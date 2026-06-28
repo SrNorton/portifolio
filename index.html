@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Glauber Norton Sena | Portfólio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container header-content">
+        <div class="brand">
+          <h1>Glauber Norton Sena</h1>
+          <p>Desenvolvedor na GenialSoft | Estudante de Engenharia de Software</p>
+        </div>
+        <nav>
+          <ul class="menu">
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#formacao">Formação</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img src="assets/img/banner.jpeg" alt="Banner de Glauber Norton Sena" class="banner-image" />
+        <div class="hero-content container">
+          <div class="hero-profile">
+            <img src="assets/img/perfil.jpeg" alt="Foto de perfil de Glauber Norton Sena" class="profile-photo" />
+            <div>
+              <h2>Glauber Norton Sena</h2>
+              <p>Desenvolvedor na GenialSoft | Estudante de Engenharia de Software</p>
+            </div>
+          </div>
+          <p>Tenho diversos projetos voltados para dispositivos móveis e já estou há um ano no mercado. Navegue pelo site para conferir meu trabalho e como posso contribuir em novas soluções.</p>
+        </div>
+      </section>
+
+      <section id="sobre" class="container section-block">
+        <h2>Sobre</h2>
+        <p>Olá! Sou Glauber Norton Sena, tenho 36 anos e moro em Ipatinga, MG. Trabalho como desenvolvedor na GenialSoft e estou cursando Engenharia de Software. Tenho diversos projetos voltados para dispositivos móveis e já estou há um ano no mercado.</p>
+      </section>
+
+      <section id="formacao" class="container section-block">
+        <h2>Formação</h2>
+        <p>Atualmente cursando Engenharia de Software. Tenho foco em tecnologias móveis, experiência do usuário e desenvolvimento ágil.</p>
+      </section>
+
+      <section id="portfolio" class="container section-block">
+        <h2>Portfólio</h2>
+        <p>Projetos para dispositivos móveis com atenção à performance, usabilidade e integração com serviços.</p>
+        <ul>
+          <li>Aplicativo de consumo de conteúdo para smartphones</li>
+          <li>Prototipagem de interface para apps Android e iOS</li>
+          <li>Soluções mobile-first com foco em experiência do usuário</li>
+        </ul>
+      </section>
+
+      <section id="contato" class="container section-block">
+        <h2>Contato</h2>
+        <ul class="contact-list">
+          <li>Email: <a href="mailto:glauberfreestyle@gmail.com">glauberfreestyle@gmail.com</a></li>
+          <li>Telefone: <a href="tel:+5531985094387">(31) 98509-4387</a></li>
+          <li>GitHub: <a href="https://github.com/SrNorton" target="_blank" rel="noopener noreferrer">SrNorton</a></li>
+          <li>LinkedIn: <a href="https://www.linkedin.com/in/glauber-sena-7ab8762a2/" target="_blank" rel="noopener noreferrer">glauber-sena-7ab8762a2</a></li>
+        </ul>
+
+        <form id="contact-form" class="contact-form">
+          <div class="form-group">
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="name" />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="5"></textarea>
+          </div>
+
+          <p id="form-message" class="form-message" aria-live="polite"></p>
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
